@@ -144,6 +144,22 @@ Install required python libraries:
 
 `sudo pip install -r requirements.txt --ignore-installed six`
 
+## Fedora
+### Install via Script (Recommended)
+
+Download leviathan by cloning the Git repository:
+
+`git clone https://github.com/leviathan-framework/leviathan.git`
+
+Go inside the folder
+
+`cd leviathan`
+
+Run installiation script.
+
+`bash scripts/fedora_install.sh`
+
+It's done!
 
 ## Requirements
 Python version 2.7.x is required for running this program.
